@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { FaBell } from 'react-icons/fa';
 import { MdDarkMode } from 'react-icons/md';
 import { HiMenu } from 'react-icons/hi';
+import { HiXMark } from 'react-icons/hi2'; // Close icon
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -100,7 +101,7 @@ const Navbar = () => {
           onClick={() => setIsOpen(!isOpen)}
           className="md:hidden text-gray-700 focus:outline-none"
         >
-          <HiMenu size={32} />
+          {isOpen ? <HiXMark size={32} /> : <HiMenu size={32} />}
         </button>
       </div>
 
