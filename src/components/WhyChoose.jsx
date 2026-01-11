@@ -43,14 +43,14 @@ const features = [
 
 const FeaturesSection = () => {
   return (
-    <section className="relative bg-gradient-to-br from-indigo-900 via-purple-800 to-indigo-700 py-24 px-6 md:px-12 lg:px-24 text-white">
+    <section className="relative bg-gradient-to-br from-indigo-900 via-purple-800 to-indigo-700 py-24 px-6 md:px-12 lg:px-24 text-white overflow-hidden">
       {/* Glow accents */}
-      <div className="absolute -top-24 -left-24 h-72 w-72 bg-pink-500/20 blur-3xl rounded-full" />
-      <div className="absolute -bottom-24 -right-24 h-72 w-72 bg-yellow-400/20 blur-3xl rounded-full" />
+      <div className="absolute -top-24 -left-24 h-72 w-72 bg-pink-500/20 blur-3xl rounded-full pointer-events-none" />
+      <div className="absolute -bottom-24 -right-24 h-72 w-72 bg-yellow-400/20 blur-3xl rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto text-center mb-20 relative z-10">
         {/* Heading */}
-        <h2 className="text-5xl font-extrabold leading-tight">
+        <h2 className="text-5xl font-extrabold leading-tight break-words">
           Why Choose <span className="bg-gradient-to-r from-yellow-400 to-pink-500 bg-clip-text text-transparent">3D Mock Platform?</span>
         </h2>
         {/* Subtext */}

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { FaBell } from 'react-icons/fa';
 import { MdDarkMode } from 'react-icons/md';
+import { HiMenu } from 'react-icons/hi';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,7 +14,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-white shadow-md border-b border-gray-200">
+    <nav className="fixed top-0 w-full z-50 bg-white shadow-md border-b border-gray-200 overflow-x-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center h-20">
         
         {/* Logo */}
@@ -99,7 +100,7 @@ const Navbar = () => {
           onClick={() => setIsOpen(!isOpen)}
           className="md:hidden text-gray-700 focus:outline-none"
         >
-          ☰
+          <HiMenu size={32} />
         </button>
       </div>
 

@@ -31,15 +31,15 @@ const CountdownSection = () => {
   }, [activeExam]);
 
   return (
-    <section className="bg-gradient-to-r from-indigo-900 via-purple-800 to-indigo-700 text-white py-24 px-6 md:px-12 lg:px-24">
+    <section className="relative bg-gradient-to-r from-indigo-900 via-purple-800 to-indigo-700 text-white py-24 px-6 md:px-12 lg:px-24 overflow-hidden">
       <div className="max-w-6xl mx-auto text-center mb-12">
         {/* Toggle */}
-        <div className="inline-flex rounded-full bg-white/10 backdrop-blur-md p-1 border border-white/20 mb-6">
+        <div className="inline-flex flex-wrap justify-center rounded-full bg-white/10 backdrop-blur-md p-1 border border-white/20 mb-6">
           {Object.keys(exams).map((exam) => (
             <button
               key={exam}
               onClick={() => setActiveExam(exam)}
-              className={`px-6 py-2 text-sm font-semibold rounded-full transition
+              className={`px-6 py-2 text-sm font-semibold rounded-full transition w-full sm:w-auto
                 ${activeExam === exam ? 'bg-white text-indigo-900 shadow-md' : 'text-white/80 hover:text-white'}`}
             >
               {exam}
@@ -48,7 +48,7 @@ const CountdownSection = () => {
         </div>
 
         {/* Heading */}
-        <h2 className="text-4xl md:text-5xl font-extrabold leading-tight">
+        <h2 className="text-4xl md:text-5xl font-extrabold leading-tight break-words">
           Countdown to <span className="text-pink-400">{activeExam}</span> Exam
         </h2>
         <p className="text-lg md:text-xl text-indigo-100 mt-4">
@@ -80,13 +80,13 @@ const CountdownSection = () => {
       <div className="mt-12 flex flex-col sm:flex-row justify-center items-center gap-6">
         <a
           href="/mock-tests"
-          className="px-8 py-4 rounded-xl font-semibold text-indigo-900 bg-white hover:bg-indigo-100 transition shadow-lg text-lg"
+          className="px-8 py-4 rounded-xl font-semibold text-indigo-900 bg-white hover:bg-indigo-100 transition shadow-lg text-lg w-full sm:w-auto text-center"
         >
           Start Practicing Now
         </a>
         <a
           href="/schedule"
-          className="px-8 py-4 rounded-xl font-semibold text-white/90 border border-white/20 hover:bg-white/10 transition text-lg"
+          className="px-8 py-4 rounded-xl font-semibold text-white/90 border border-white/20 hover:bg-white/10 transition text-lg w-full sm:w-auto text-center"
         >
           Build Study Schedule
         </a>

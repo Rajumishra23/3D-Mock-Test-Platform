@@ -4,12 +4,12 @@ const HeroSection = () => {
   return (
     <section className="relative w-full min-h-[100vh] flex items-center justify-center bg-gradient-to-br from-indigo-900 via-purple-800 to-indigo-700 px-6 md:px-12 lg:px-24 pt-40 pb-32 text-white overflow-hidden">
       {/* Glow accents */}
-      <div className="absolute -top-32 -left-32 h-96 w-96 bg-pink-500/20 blur-3xl rounded-full" />
-      <div className="absolute -bottom-32 -right-32 h-96 w-96 bg-yellow-400/20 blur-3xl rounded-full" />
+      <div className="absolute -top-32 -left-32 h-96 w-96 bg-pink-500/20 blur-3xl rounded-full pointer-events-none" />
+      <div className="absolute -bottom-32 -right-32 h-96 w-96 bg-yellow-400/20 blur-3xl rounded-full pointer-events-none" />
 
       <div className="max-w-5xl mx-auto text-center space-y-10 relative z-10">
         {/* Headline */}
-        <h1 className="text-5xl md:text-7xl font-extrabold leading-tight">
+        <h1 className="text-5xl md:text-7xl font-extrabold leading-tight break-words">
           Master Your Exams with <br />
           <span className="bg-gradient-to-r from-yellow-400 via-orange-500 to-pink-500 bg-clip-text text-transparent animate-gradient">
             3D Mock Test Platform
@@ -38,14 +38,14 @@ const HeroSection = () => {
           <a
             href="/mock-tests"
             className="px-10 py-5 rounded-xl font-semibold text-indigo-900 text-lg bg-gradient-to-r from-yellow-400 to-yellow-500 
-                       hover:from-yellow-500 hover:to-yellow-600 shadow-2xl transition duration-300"
+                       hover:from-yellow-500 hover:to-yellow-600 shadow-2xl transition duration-300 w-full sm:w-auto text-center"
           >
             Start Mock Test
           </a>
           <a
             href="/materials"
             className="px-10 py-5 rounded-xl font-semibold text-yellow-300 text-lg border border-yellow-300 
-                       hover:bg-yellow-50/10 transition duration-300 shadow-lg"
+                       hover:bg-yellow-50/10 transition duration-300 shadow-lg w-full sm:w-auto text-center"
           >
             Browse Materials
           </a>

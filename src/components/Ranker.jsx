@@ -25,12 +25,12 @@ const TopRankersSection = () => {
   return (
     <section className="relative bg-gradient-to-br from-indigo-900 via-purple-800 to-indigo-700 py-24 px-6 md:px-12 lg:px-24 text-white overflow-hidden">
       {/* Glow accents */}
-      <div className="absolute -top-32 -left-32 h-72 w-72 bg-pink-500/20 blur-3xl rounded-full" />
-      <div className="absolute -bottom-32 -right-32 h-72 w-72 bg-yellow-400/20 blur-3xl rounded-full" />
+      <div className="absolute -top-32 -left-32 h-72 w-72 bg-pink-500/20 blur-3xl rounded-full pointer-events-none" />
+      <div className="absolute -bottom-32 -right-32 h-72 w-72 bg-yellow-400/20 blur-3xl rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto text-center mb-20 relative z-10">
         {/* Heading */}
-        <h2 className="text-5xl md:text-6xl font-extrabold leading-tight">
+        <h2 className="text-5xl md:text-6xl font-extrabold leading-tight break-words">
           Our <span className="bg-gradient-to-r from-yellow-400 via-orange-500 to-pink-500 bg-clip-text text-transparent">Top Rankers</span>
         </h2>
 
@@ -47,7 +47,7 @@ const TopRankersSection = () => {
       </div>
 
       {/* Ranker Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-10 relative z-10">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-10 relative z-10 max-w-6xl mx-auto">
         {rankers.map((ranker, index) => (
           <div
             key={index}
@@ -58,7 +58,7 @@ const TopRankersSection = () => {
               <img
                 src={ranker.image}
                 alt={ranker.name}
-                className="h-24 w-24 rounded-full object-cover border-4 border-yellow-400 shadow-lg"
+                className="h-24 w-24 rounded-full object-cover border-4 border-yellow-400 shadow-lg max-w-full"
               />
             </div>
 

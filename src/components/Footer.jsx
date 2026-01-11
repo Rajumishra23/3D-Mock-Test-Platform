@@ -3,12 +3,16 @@ import { FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn } from 'react-icons/f
 
 const FooterSection = () => {
   return (
-    <footer className="bg-black text-gray-400 pt-24 pb-12 px-6 md:px-12 lg:px-24">
+    <footer className="relative bg-black text-gray-400 pt-24 pb-12 px-6 md:px-12 lg:px-24 overflow-hidden">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16">
         
         {/* Logo + About */}
         <div>
-          <img src="/logo.png" alt="3D Mock Test Logo" className="h-14 mb-6" />
+          <img 
+            src="/logo.png" 
+            alt="3D Mock Test Logo" 
+            className="h-14 mb-6 max-w-full object-contain" 
+          />
           <p className="text-base leading-relaxed">
             Empowering students to excel in competitive exams through comprehensive mock tests and NCERT practice with detailed analytics.
           </p>
@@ -37,7 +41,7 @@ const FooterSection = () => {
       </div>
 
       {/* Social Icons */}
-      <div className="mt-12 flex justify-center gap-6">
+      <div className="mt-12 flex flex-wrap justify-center gap-6">
         <a href="#" className="p-3 rounded-full bg-white/10 hover:bg-yellow-400/20 transition">
           <FaFacebookF className="h-5 w-5" />
         </a>
@@ -53,7 +57,7 @@ const FooterSection = () => {
       </div>
 
       {/* Divider */}
-      <div className="mt-16 border-t border-gray-700 pt-6 text-center text-sm text-gray-500 font-medium">
+      <div className="mt-16 border-t border-gray-700 pt-6 text-center text-sm text-gray-500 font-semibold ">
         © 2026 3D Mock Test Platform. All rights reserved.
       </div>
     </footer>
